@@ -1,0 +1,36 @@
+[project]
+name = "my_poetry"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "tharhtetsan", email = "tharhtetsan.ai@gmail.com"}
+]
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "tensorflow (>=2.16.2,<3.0.0)",
+    "fastapi (>=0.136.1,<0.137.0)",
+    "transformers (>=4.42.4,<5.0.0)",
+    "openai (>=2.37.0,<3.0.0)",
+    "accelerate (>=1.13.0,<2.0.0)",
+    "torch (>=2.12.0,<3.0.0)",
+    "soundfile (>=0.13.1,<0.14.0)",
+    "uvicorn[standard] (>=0.35.0,<1.0.0)",
+    "pillow (>=12.2.0,<13.0.0)",
+    "matplotlib (>=3.10.9,<4.0.0)",
+    "pandas (>=3.0.3,<4.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "tensorflow-macos (>=2.16.2,<3.0.0)",
+    "tensorflow-metal (>=1.2.0,<2.0.0)",
+    "ipykernel (>=7.2.0,<8.0.0)"
+]

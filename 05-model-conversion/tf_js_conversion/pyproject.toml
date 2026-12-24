@@ -1,0 +1,18 @@
+[project]
+name = "tf-js-conversion"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "tharhtetsan",email = "tharhtetsan.ai@gmail.com"}
+]
+requires-python = ">=3.12"
+dependencies = [
+    "tensorflow (==2.19.0)",
+    "tensorflowjs (==4.22.0)",
+    "setuptools (<81)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MNIST Digit Recognition</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>MNIST Digit Recognition</h1>
+        <p>Upload a handwritten digit image (0–9)</p>
+
+        <input type="file" id="imageInput" accept="image/*">
+
+        <div>
+            <img id="preview" alt="Image preview">
+        </div>
+
+        <button id="predictButton" disabled>Predict Digit</button>
+
+        <h2 id="result">Loading model...</h2>
+        <p id="confidence"></p>
+
+        <div id="predictions"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

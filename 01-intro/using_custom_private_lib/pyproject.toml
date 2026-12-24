@@ -1,0 +1,22 @@
+[project]
+name = "custom-private-lib-test"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "tharhtetsan",email = "tharhtetsan.ai@gmail.com"}
+]
+requires-python = ">=3.14"
+dependencies = [
+    "my-py-private-lib @ git+ssh://git@github.com/tharhtetsan/my-py-private-lib.git",
+    "tensorflow (==2.22.0rc0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "ipykernel (>=7.2.0,<8.0.0)"
+]
